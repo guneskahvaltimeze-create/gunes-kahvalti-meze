@@ -1,0 +1,128 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#304b36">
+    <title>GÜNEŞ | Kahvaltı & Meze</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-theme="olive">
+
+<header class="header">
+    <a class="logo" href="#anasayfa">
+        <span class="sun">☀</span>
+        <span><strong>GÜNEŞ</strong><small>KAHVALTI & MEZE</small></span>
+    </a>
+
+    <button class="mobile-button" id="mobileButton" aria-label="Menüyü aç">☰</button>
+
+    <nav id="nav">
+        <a href="#anasayfa">Ana Sayfa</a>
+        <a href="#menu">Menümüz</a>
+        <a href="#hakkimizda">Hakkımızda</a>
+        <a href="#iletisim">Bize Ulaşın</a>
+    </nav>
+
+    <div class="theme-area">
+        <button id="themeButton" class="theme-button">◐ Tema</button>
+        <div id="themeMenu" class="theme-menu">
+            <button data-theme="olive">🟢 Zeytin Yeşili</button>
+            <button data-theme="cream">🟡 Krem</button>
+            <button data-theme="night">⚫ Gece</button>
+            <button data-theme="berry">🔴 Bordo</button>
+        </div>
+    </div>
+</header>
+
+<main>
+    <section class="hero" id="anasayfa">
+        <div class="hero-content reveal">
+            <span class="eyebrow">GÜNE GÜZEL BİR BAŞLANGIÇ</span>
+            <h1>Güneş gibi<br><em>içinizi ısıtan</em><br>lezzetler.</h1>
+            <p>Özenle hazırlanan kahvaltılar, nefis mezeler ve sıcacık bir ortam...</p>
+            <div class="hero-buttons">
+                <a href="#menu" class="main-button">MENÜYÜ KEŞFET ↓</a>
+                <a href="#iletisim" class="outline-button">BİZE ULAŞIN</a>
+            </div>
+        </div>
+
+        <div class="hero-image reveal">
+            <img src="images/serpme.jpg" alt="GÜNEŞ serpme kahvaltı">
+            <div class="image-label">GÜNEŞ SOFRASI</div>
+        </div>
+    </section>
+
+    <section class="about reveal" id="hakkimizda">
+        <span class="eyebrow">BİZİ TANIYIN</span>
+        <h2>Güzel sofralar,<br><em>güzel anılar</em> biriktirir.</h2>
+        <p>
+            GÜNEŞ Kahvaltı & Meze'de güne keyifli bir kahvaltıyla
+            başlayabilir, sevdiklerinizle lezzetli mezelerin tadını
+            çıkarabilirsiniz. Soframıza bekleriz!
+        </p>
+    </section>
+
+    <section class="menu-section" id="menu">
+        <div class="section-heading reveal">
+            <span class="eyebrow">SOFRAMIZDAN SEÇTİKLERİMİZ</span>
+            <h2>Lezzet <em>menümüz</em></h2>
+            <p>Canınız ne çektiyse burada sizi bekliyor.</p>
+        </div>
+
+        <input type="search" id="searchInput" placeholder="Menüde ürün ara...">
+
+        <div id="categories" class="categories"></div>
+        <div id="products" class="products"></div>
+        <p id="emptyMessage" hidden>Aradığınız ürün bulunamadı.</p>
+    </section>
+
+    <section class="banner reveal">
+        <span class="eyebrow">SOFRAMIZDA YERİNİZ HAZIR</span>
+        <h2>Bir kahvaltı,<br><em>biraz GÜNEŞ...</em></h2>
+        <a href="#iletisim" class="main-button">BİZE ULAŞIN ↗</a>
+    </section>
+
+    <section class="contact" id="iletisim">
+        <div class="section-heading reveal">
+            <span class="eyebrow">YOLUMUZU BULUŞTURALIM</span>
+            <h2>Bize <em>ulaşın</em></h2>
+            <p>Sizi GÜNEŞ'e bekliyoruz.</p>
+        </div>
+
+        <div class="contact-grid">
+            <div class="contact-info">
+                <span class="eyebrow">GÜNEŞ KAHVALTI & MEZE</span>
+                <h3>Bir kahveye bekleriz!</h3>
+                <p>📍 Savaş Mahallesi, Ziya Gökalp Caddesi No:25/A, İskenderun / Hatay</p>
+                <p>☎ <a href="tel:+905319933593">0531 993 35 93</a></p>
+                <a class="main-button" href="https://wa.me/905319933593" target="_blank" rel="noopener">
+                    WHATSAPP'TAN ULAŞIN ↗
+                </a>
+                <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Ziya+Gokalp+Caddesi+25A+Iskenderun+Hatay" target="_blank" rel="noopener">
+                    Google Haritalar'da yol tarifi al →
+                </a>
+            </div>
+
+            <iframe
+                src="https://www.google.com/maps?q=Ziya+Gokalp+Caddesi+25A+Iskenderun+Hatay&output=embed"
+                loading="lazy"
+                title="GÜNEŞ Kahvaltı & Meze harita konumu">
+            </iframe>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <div class="footer-sun">☀</div>
+    <h2>GÜNEŞ</h2>
+    <p>Kahvaltı & Meze</p>
+    <small>© 2026 GÜNEŞ Kahvaltı & Meze</small>
+</footer>
+
+<a class="whatsapp-float" href="https://wa.me/905319933593" target="_blank" rel="noopener" aria-label="WhatsApp">✆</a>
+
+<script src="script.js"></script>
+</body>
+</html>
